@@ -275,6 +275,7 @@
   <rect x="554" y="152" width="14" height="14" rx="3" fill="#2c5d87"/>
   <rect x="554" y="170" width="14" height="14" rx="3" fill="#21262d" stroke="#2b323b" stroke-width="0.75"/>
   <rect x="554" y="188" width="14" height="14" rx="3" fill="#21262d" stroke="#2b323b" stroke-width="0.75"/>
+  <rect x="554" y="206" width="14" height="14" rx="3" fill="#21262d" stroke="#2b323b" stroke-width="0.75"/>
   <text x="568" y="243.5" text-anchor="end" class="axis">More</text>
   <text x="458.0" y="243.5" text-anchor="end" class="axis">Less</text>
   <rect x="465.0" y="234" width="11" height="11" rx="2.5" fill="#21262d" stroke="#2b323b" stroke-width="0.75"/>
